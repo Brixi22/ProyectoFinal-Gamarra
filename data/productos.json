@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Pack Proteina + creatina MuscleTech",
+    "precioOriginal": 1200,
+    "precioOferta": 900,
+    "imagen": "img/suples.png",
+    "categoria": "suplementos"
+  },
+  {
+    "nombre": "Pack 8 Blusas deportivas",
+    "precioOriginal": 900,
+    "precioOferta": 600,
+    "imagen": "img/blusa.png",
+    "categoria": "ropa"
+  },
+  {
+    "nombre": "Pack Leggins Seamless",
+    "precioOriginal": 900,
+    "precioOferta": 600,
+    "imagen": "img/leggins.jpg",
+    "categoria": "ropa"
+  },
+  {
+    "nombre": "Duo Magnesio + Vitaminas D3,K2",
+    "precioOriginal": 900,
+    "precioOferta": 350,
+    "imagen": "img/duo.png",
+    "categoria": "suplementos"
+  },
+  {
+    "nombre": "Colageno Hidrolizado + Vitamina C",
+    "precioOriginal": 1200,
+    "precioOferta": 750,
+    "imagen": "img/colage.png",
+    "categoria": "suplementos"
+  },
+  {
+    "nombre": "Pack Preentreno + Bcaa&Glutamina",
+    "precioOriginal": 1500,
+    "precioOferta": 1200,
+    "imagen": "img/pree.png",
+    "categoria": "suplementos"
+  }
+]

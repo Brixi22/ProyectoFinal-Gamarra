@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Fitness</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+<section class="header">
+  <h1>Tienda de Productos Fitness</h1>
+</section>
+
+<section class="hero">
+  <h1>Entrena sin límites</h1>
+  <p>Ropa y suplementos de alto rendimiento</p>
+</section>
+
+<section class="seccion-banner">
+  <div class="banner-imagen">
+    <img src="img/remove.png" alt="Pareja fitness con pesas">
+  </div>
+  <div class="banner-contenido">
+    <h2>Transforma tu cuerpo</h2>
+    <p>Descubre nuestra colección completa de ropa deportiva y suplementos de alta calidad para llevar tu entrenamiento al siguiente nivel.</p>
+    <button id="btnComprar">Compra Ahora</button>
+  </div>
+</section>
+
+<div id="contenedorBuscador"></div>
+<input type="text" id="buscador" placeholder="Buscar productos">
+
+<!-- HEADER DEL CARRITO  -->
+<div class="carrito-header" id="carritoHeader">
+  🛒 Carrito <span id="contador">0</span>
+</div>
+
+<div id="contenedorDestacados"></div>
+
+<section class="bloque">
+  <h2>Ropa Deportiva</h2>
+  <div class="productos" id="ropa"></div>
+</section>
+
+<section class="bloque">
+  <h2>Suplementos</h2>
+  <div class="productos" id="suplementos"></div>
+</section>
+
+<section class="bloque">
+  <h2>Accesorios</h2>
+  <div class="productos" id="accesorios"></div>
+</section>
+
+<div id="contenedorOfertas"></div>
+
+<section class="bloque-ofertas">
+  <div id="productosJSON" class="productos"></div>
+</section>
+
+<!-- SECCIÓN DEL CARRITO -->
+<section id="seccionCarrito">
+  <button id="cerrarCarrito" class="btnCerrarCarrito">✕</button>
+  <h2>Carrito de compras</h2>
+  <div id="carrito"></div>
+  <h3 id="total"></h3>
+  <button id="vaciarCarrito">Vaciar carrito</button>
+  <button id="btnComprar">Finalizar compra</button>
+</section>
+
+
+
+
+<script src="js/tienda.js" defer></script>
+</body>
+</html>
